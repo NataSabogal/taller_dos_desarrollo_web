@@ -1,11 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<body>
-    
+
+<body align="center">
+    <h1>Ficha de Inscripción</h1>
+    <hr>
+    <form>
+        <label>Nombre Completo: </label>
+        <input type="text" id="name"><br><br>
+        <label>Fecha de Nacimiento: </label>
+        <input type="date" id="nacimiento"><br><br>
+        <label>Edad: </label>
+        <input type="text" id="edad" placeholder="Edad calculada"><br><br>
+        <label>Lugar de Nacimiento</label>
+        <select>
+            <option>Antioquia</option>
+            <option>Amazonas</option>
+            <option>Bogota</option>
+            <option>Caldas</option>
+            <option>Caqueta</option>
+            <option>Choco</option>
+            <option>Cesar</option>
+            <option>Boyaca</option>
+            <option>Huila</option>
+            <option>La Guajira</option>
+            <option>Magdalena</option>
+            <option>Meta</option>
+            <option>Nariño</option>
+            <option>Quindio</option>
+            <option>Risaralda</option>
+            <option>Sucre</option>
+            <option>Tolima</option>
+            <option>Valle del Cauca</option>
+            <option>Vaupes</option>
+            <option>Vichada</option>
+        </select><br><br>
+        <label>Grado que Ingresa:</label>
+        <select>
+            <option>TRANCICIÓN</option>
+            <option>PRIMERO</option>
+            <option>SEGUNDO</option>
+            <option>TERCERO</option>
+            <option>CUARTO</option>
+            <option>QUINTO</option>
+        </select>
+        <label>Jornada: </label>
+        <input type="radio" name="jornada"> Mañana
+        <input type="radio" name="jornada"> Tarde
+        <label>Domicilio: </label>
+        <input type="text" id="domicilio">
+        <label>Telefono: </label>
+        <input type="text" id="tel">
+    </form>
+    <hr>
+    <input type="submit" value="Atras" onclick="window.location.href='index.html'">
+
 </body>
+
 </html>
