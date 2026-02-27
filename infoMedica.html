@@ -1,11 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
-    
+    <form align="center">
+        <h1>Información Médica</h1>
+        <hr>
+        <label>Tipo de sangre:</label><br><br>
+        <input type="radio" name="sangre"> A+
+        <input type="radio" name="sangre"> A-
+        <input type="radio" name="sangre"> B+
+        <input type="radio" name="sangre"> B-
+        <input type="radio" name="sangre"> AB+
+        <input type="radio" name="sangre"> AB-
+        <input type="radio" name="sangre"> O+
+        <input type="radio" name="sangre"> O-<br><br>
+        <label>Enfermedades:</label><br><br>
+        <input type="checkbox" name="enfermedades"> Diabetes<br>
+        <input type="checkbox" name="enfermedades"> Hipertensión<br>
+        <input type="checkbox" name="enfermedades"> Asma<br>
+        <input type="checkbox" name="enfermedades"> Alergias<br>
+        <input type="checkbox" name="enfermedades"> Otra<br><br>
+        <label>Medicamentos que consume:</label>
+        <input type="text" id="medicamentos"><br><br>
+        <label>¿Cuenta con sus vacunas al día?</label>
+        <input type="radio" name="vacunas"> Sí
+        <input type="radio" name="vacunas"> No<br><br>
+        <label>¿Tiene alguna discapacidad?</label>
+        <input type="radio" name="discapacidad"> Sí
+        <input type="radio" name="discapacidad"> No<br><br>
+        <label>En caso de tener discapacidad, describa cuál:</label>
+        <input type="text" id="discapacidad"><br><br>
+        <label>¿Tiene alguna condición médica especial?</label>
+        <input type="text" id="condicion"><br><br>
+        <hr>
+        <input type="submit" value="Atras" onclick="window.location.href='index.html'">
+    </form>
+
 </body>
+
 </html>
